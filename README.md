@@ -1,5 +1,9 @@
 ## Hi there 👋 It's me Keerthi
 
+<div id="header" align="center">
+  <img src="https://media.giphy.com/media/WSBeyxvC1jH496xQGA/giphy.gif" width="130"/>
+</div>
+
 Junior Python Full Stack Developer 
 <img align="right" width="370" height="290" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif">                                                
 - 🌱 I’m currently looking for a new Job
